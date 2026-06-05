@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème principal avec ActionBar marron -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/marron</item>
+        <item name="colorPrimaryDark">@color/marron_fonce</item>
+        <item name="colorAccent">@color/beige_fonce</item>
+        <item name="android:windowBackground">@color/blanc_casse</item>
+    </style>
+
+    <!-- Style bouton marron -->
+    <style name="BoutonMarron">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:backgroundTint">@color/marron</item>
+        <item name="android:textColor">@color/blanc</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+</resources>

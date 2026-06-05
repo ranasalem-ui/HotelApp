@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ACTIVITÉ 2 : Choisir le type de réservation (Repas ou Chambre) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanc_casse">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Que souhaitez-vous réserver ?"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- === SECTION REPAS === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Réservation Repas"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Bouton Petit-déjeuner -->
+        <Button
+            android:id="@+id/btn_petit_dejeuner"
+            style="@style/BoutonMarron"
+            android:text="Petit-déjeuner"/>
+
+        <!-- Bouton Déjeuner -->
+        <Button
+            android:id="@+id/btn_dejeuner"
+            style="@style/BoutonMarron"
+            android:text="Déjeuner"/>
+
+        <!-- Bouton Dîner -->
+        <Button
+            android:id="@+id/btn_diner"
+            style="@style/BoutonMarron"
+            android:text="Dîner"/>
+
+        <!-- Bouton Repas Complet -->
+        <Button
+            android:id="@+id/btn_repas_complet"
+            style="@style/BoutonMarron"
+            android:backgroundTint="@color/beige_fonce"
+            android:textColor="@color/texte_fonce"
+            android:text="Repas Complet (3 repas)"/>
+
+        <!-- Séparateur -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/beige"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- === SECTION CHAMBRE === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Réservation Chambre"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Bouton Chambre -->
+        <Button
+            android:id="@+id/btn_chambre"
+            style="@style/BoutonMarron"
+            android:text="Choisir une Chambre"/>
+
+    </LinearLayout>
+</ScrollView>

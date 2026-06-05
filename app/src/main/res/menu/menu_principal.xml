@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Item 1 : Mes Réservations -->
+    <item
+        android:id="@+id/menu_reservations"
+        android:title="@string/mes_reservations"
+        android:showAsAction="never" />
+
+    <!-- Item 2 : À Propos -->
+    <item
+        android:id="@+id/menu_a_propos"
+        android:title="@string/a_propos"
+        android:showAsAction="never" />
+
+    <!-- Item 3 : Quitter -->
+    <item
+        android:id="@+id/menu_quitter"
+        android:title="@string/quitter"
+        android:showAsAction="never" />
+</menu>

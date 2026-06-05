@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dégradé Marron → Beige → Blanc -->
+    <color name="marron_fonce">#5D3A1A</color>    <!-- marron foncé -->
+    <color name="marron">#8B5E3C</color>           <!-- marron -->
+    <color name="marron_clair">#A0785A</color>     <!-- marron clair -->
+    <color name="beige_fonce">#C8A882</color>      <!-- beige foncé -->
+    <color name="beige">#D9C3A9</color>            <!-- beige -->
+    <color name="beige_clair">#EDE0D0</color>      <!-- beige clair -->
+    <color name="blanc_casse">#FAF6F1</color>      <!-- blanc cassé -->
+    <color name="blanc">#FFFFFF</color>            <!-- blanc pur -->
+    <color name="texte_fonce">#3E2010</color>      <!-- texte foncé -->
+    <color name="texte_clair">#FFFFFF</color>      <!-- texte clair -->
+    <color name="disponible">#4CAF50</color>       <!-- vert = disponible -->
+    <color name="indisponible">#E53935</color>     <!-- rouge = indisponible -->
+</resources>

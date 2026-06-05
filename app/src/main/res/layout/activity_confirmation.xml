@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ACTIVITÉ 6 : Confirmation de la réservation -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanc_casse">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Icône succès -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✅"
+            android:textSize="72sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Titre confirmation -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Réservation Confirmée !"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Cadre récapitulatif -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/beige_clair"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📋  Récapitulatif de votre réservation"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/marron"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Ces TextViews seront remplis par le code Java -->
+            <TextView
+                android:id="@+id/tv_recap_nom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nom : ---"
+                android:textSize="15sp"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_recap_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Type : ---"
+                android:textSize="15sp"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_recap_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date : ---"
+                android:textSize="15sp"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_recap_details"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Détails : ---"
+                android:textSize="15sp"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_recap_prix"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Prix : ---"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/marron_fonce"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_recap_telephone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Téléphone : ---"
+                android:textSize="15sp"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_recap_carte"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Carte : ---"
+                android:textSize="15sp"
+                android:textColor="@color/texte_fonce"/>
+
+        </LinearLayout>
+
+        <!-- Bouton : retour accueil -->
+        <Button
+            android:id="@+id/btn_retour_accueil"
+            style="@style/BoutonMarron"
+            android:text="🏠  Retour à l'Accueil"/>
+
+        <!-- Bouton : voir mes réservations -->
+        <Button
+            android:id="@+id/btn_voir_reservations"
+            style="@style/BoutonMarron"
+            android:backgroundTint="@color/marron_clair"
+            android:text="📋  Voir mes Réservations"/>
+
+    </LinearLayout>
+</ScrollView>

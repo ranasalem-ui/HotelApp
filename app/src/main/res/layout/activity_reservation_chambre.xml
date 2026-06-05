@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ACTIVITÉ 4 : Choisir le type de chambre -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanc_casse">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛏️  Choisissez votre chambre"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sélectionnez le type de chambre qui vous convient"
+            android:textSize="14sp"
+            android:textColor="@color/marron_clair"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- === CHAMBRE 1 : Simple (1 lit) === -->
+        <LinearLayout
+            android:id="@+id/card_simple"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/beige_clair"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛏️  Chambre Simple"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/marron_fonce"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="• 1 lit simple\n• Petite chambre confortable\n• Vue sur la cour\n• Prix : 80 DT / nuit"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginTop="8dp"/>
+
+            <!-- Disponibilité -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✅ Disponible"
+                android:textColor="@color/disponible"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btn_chambre_simple"
+                style="@style/BoutonMarron"
+                android:text="Choisir cette chambre"/>
+        </LinearLayout>
+
+        <!-- === CHAMBRE 2 : Double (2 lits) === -->
+        <LinearLayout
+            android:id="@+id/card_double"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/beige_clair"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛏️🛏️  Chambre Double"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/marron_fonce"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="• 2 lits simples\n• Chambre spacieuse\n• Vue sur le jardin\n• Prix : 130 DT / nuit"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✅ Disponible"
+                android:textColor="@color/disponible"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btn_chambre_double"
+                style="@style/BoutonMarron"
+                android:text="Choisir cette chambre"/>
+        </LinearLayout>
+
+        <!-- === CHAMBRE 3 : Suite avec Balcon === -->
+        <LinearLayout
+            android:id="@+id/card_suite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/beige_clair"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌅  Suite avec Balcon"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/marron_fonce"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="• 1 grand lit double\n• Balcon privé avec vue mer\n• Salon séparé\n• Prix : 220 DT / nuit"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✅ Disponible"
+                android:textColor="@color/disponible"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btn_chambre_suite"
+                style="@style/BoutonMarron"
+                android:text="Choisir cette chambre"/>
+        </LinearLayout>
+
+        <!-- === CHAMBRE 4 : Familiale === -->
+        <LinearLayout
+            android:id="@+id/card_familiale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/beige_clair"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👨‍👩‍👧‍👦  Chambre Familiale"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/marron_fonce"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="• 1 lit double + 2 lits simples\n• Grande chambre\n• Vue sur la piscine\n• Prix : 300 DT / nuit"
+                android:textColor="@color/texte_fonce"
+                android:layout_marginTop="8dp"/>
+
+            <!-- Cette chambre est indisponible (exemple) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="❌ Indisponible"
+                android:textColor="@color/indisponible"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btn_chambre_familiale"
+                style="@style/BoutonMarron"
+                android:backgroundTint="@color/beige_fonce"
+                android:enabled="false"
+                android:text="Non disponible"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.hotelapp'
+    compileSdkVersion 33
+
+    defaultConfig {
+        applicationId "com.example.hotelapp"
+        minSdkVersion 21        // Android 5.0 minimum
+        targetSdkVersion 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // Permet d'utiliser les lambdas Java 8 (v -> { ... })
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // AppCompat : pour avoir l'ActionBar sur tous les téléphones Android
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+
+    // Material Design : pour les boutons, couleurs, etc.
+    implementation 'com.google.android.material:material:1.9.0'
+
+    // ConstraintLayout (utilisé parfois dans les layouts)
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+}

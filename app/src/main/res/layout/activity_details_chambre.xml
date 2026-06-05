@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ACTIVITÉ 5 : Détails de la réservation chambre (dates, nom, etc.) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanc_casse">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Titre de la chambre choisie -->
+        <TextView
+            android:id="@+id/tv_chambre_choisie"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chambre Simple"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Prix de la chambre -->
+        <TextView
+            android:id="@+id/tv_prix_chambre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="80 DT / nuit"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- === NOM DU CLIENT === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Votre nom :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/et_nom_client"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entrez votre nom complet"
+            android:inputType="textPersonName"
+            android:backgroundTint="@color/marron"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- === DATE D'ARRIVÉE === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📅  Date d'arrivée :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <DatePicker
+            android:id="@+id/date_arrivee"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:calendarViewShown="false"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- === DATE DE DÉPART === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📅  Date de départ :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <DatePicker
+            android:id="@+id/date_depart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:calendarViewShown="false"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Prix total calculé -->
+        <TextView
+            android:id="@+id/tv_prix_total"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Prix total : -- DT"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:gravity="center"
+            android:background="@color/beige_clair"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- === SÉPARATEUR INFORMATIONS PERSONNELLES === -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤  Informations personnelles"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- === NUMÉRO DE TÉLÉPHONE === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📱  Numéro de téléphone :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/et_telephone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : +216 XX XXX XXX"
+            android:inputType="phone"
+            android:backgroundTint="@color/marron"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- === NUMÉRO DE CARTE BANCAIRE === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💳  Numéro de carte bancaire :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/et_carte_credit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="XXXX XXXX XXXX XXXX"
+            android:inputType="number"
+            android:maxLength="16"
+            android:backgroundTint="@color/marron"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔒  Vos informations sont sécurisées et chiffrées."
+            android:textSize="12sp"
+            android:textColor="@color/marron_clair"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Bouton confirmer -->
+        <Button
+            android:id="@+id/btn_confirmer_chambre"
+            style="@style/BoutonMarron"
+            android:text="Confirmer la Réservation ✓"/>
+
+    </LinearLayout>
+</ScrollView>

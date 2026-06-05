@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ACTIVITÉ 3 : Réservation d'un repas avec date, heure, nombre de personnes -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanc_casse">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Titre dynamique (sera modifié par le code Java) -->
+        <TextView
+            android:id="@+id/tv_titre_repas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Réservation Repas"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Heure du repas -->
+        <TextView
+            android:id="@+id/tv_heure_repas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Heure : 07h00 - 10h00"
+            android:textSize="14sp"
+            android:textColor="@color/marron_clair"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- === VOTRE NOM === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Votre nom :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/et_nom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entrez votre nom"
+            android:inputType="textPersonName"
+            android:backgroundTint="@color/marron"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- === DATE === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date de réservation :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- DatePicker intégré directement dans le layout -->
+        <DatePicker
+            android:id="@+id/date_picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:calendarViewShown="false"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- === NOMBRE DE PERSONNES === -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre de personnes :"
+            android:textSize="16sp"
+            android:textColor="@color/marron"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- NumberPicker pour choisir 1 à 10 personnes -->
+        <NumberPicker
+            android:id="@+id/number_picker_personnes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- === BOUTON SUIVANT === -->
+        <Button
+            android:id="@+id/btn_confirmer_repas"
+            style="@style/BoutonMarron"
+            android:text="Confirmer la Réservation ✓"/>
+
+    </LinearLayout>
+</ScrollView>

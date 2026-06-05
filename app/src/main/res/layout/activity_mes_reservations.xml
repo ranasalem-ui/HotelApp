@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ACTIVITÉ 7 : Liste de toutes les réservations (depuis la base SQLite) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/blanc_casse">
+
+    <!-- En-tête -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/beige_clair"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mes Réservations"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"/>
+
+    </LinearLayout>
+
+    <!-- ListView pour afficher les réservations -->
+    <ListView
+        android:id="@+id/listview_reservations"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/beige"
+        android:dividerHeight="1dp"/>
+
+    <!-- Message si la liste est vide -->
+    <TextView
+        android:id="@+id/tv_vide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aucune réservation pour l'instant.\nFaites votre première réservation !"
+        android:textSize="16sp"
+        android:textColor="@color/marron_clair"
+        android:gravity="center"
+        android:padding="40dp"
+        android:visibility="gone"/>
+
+    <!-- Bouton supprimer tout -->
+    <Button
+        android:id="@+id/btn_supprimer_tout"
+        style="@style/BoutonMarron"
+        android:backgroundTint="@color/indisponible"
+        android:text="Supprimer toutes les réservations"
+        android:layout_margin="16dp"/>
+
+</LinearLayout>

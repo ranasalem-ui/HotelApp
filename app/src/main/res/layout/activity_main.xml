@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ACTIVITÉ 1 : Écran d'accueil de l'hôtel -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanc_casse">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Icône hôtel (emoji dans TextView) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏨"
+            android:textSize="80sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Nom de l'hôtel -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hôtel Luxe"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/marron_fonce"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Sous-titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bienvenue dans votre hôtel de luxe"
+            android:textSize="16sp"
+            android:textColor="@color/marron_clair"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Ligne séparatrice -->
+        <View
+            android:layout_width="200dp"
+            android:layout_height="2dp"
+            android:background="@color/beige_fonce"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Bouton : Faire une réservation -->
+        <Button
+            android:id="@+id/btn_reserver"
+            style="@style/BoutonMarron"
+            android:text="🛎️  Faire une Réservation"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Bouton : Voir mes réservations -->
+        <Button
+            android:id="@+id/btn_mes_reservations"
+            style="@style/BoutonMarron"
+            android:backgroundTint="@color/marron_clair"
+            android:text="📋  Mes Réservations"/>
+
+        <!-- Texte informatif en bas -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⭐⭐⭐⭐⭐  Hôtel 5 étoiles"
+            android:textSize="14sp"
+            android:textColor="@color/beige_fonce"
+            android:layout_marginTop="32dp"/>
+
+    </LinearLayout>
+</ScrollView>

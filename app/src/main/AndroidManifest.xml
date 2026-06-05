@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.hotelapp">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round">
+
+        <!-- Activité 1 : Accueil (principale) -->
+        <activity android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activité 2 : Choisir le type de réservation -->
+        <activity android:name=".ChoixTypeActivity" />
+
+        <!-- Activité 3 : Réservation Repas -->
+        <activity android:name=".ReservationRepasActivity" />
+
+        <!-- Activité 4 : Réservation Chambre -->
+        <activity android:name=".ReservationChambreActivity" />
+
+        <!-- Activité 5 : Détails Chambre -->
+        <activity android:name=".DetailsChambreActivity" />
+
+        <!-- Activité 6 : Confirmation -->
+        <activity android:name=".ConfirmationActivity" />
+
+        <!-- Activité 7 : Mes Réservations (liste BDD) -->
+        <activity android:name=".MesReservationsActivity" />
+
+        <!-- Activité 8 : À propos -->
+        <activity android:name=".AProposActivity" />
+
+    </application>
+
+</manifest>

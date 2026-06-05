@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hôtel Luxe</string>
+    <string name="a_propos">À Propos</string>
+    <string name="quitter">Quitter</string>
+    <string name="mes_reservations">Mes Réservations</string>
+</resources>
+
